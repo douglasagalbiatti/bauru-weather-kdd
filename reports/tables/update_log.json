@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-11-30T18:34:53.652143+00:00",
-  "previous_last_timestamp": "2026-11-27 23:00:00",
-  "new_last_timestamp": "2026-11-28 23:00:00",
-  "new_records_added_hours": 24,
-  "total_records_hourly": 148224,
-  "total_records_daily": 6176,
-  "total_records_monthly": 203
+  "updated_at_utc": "2026-12-03T06:27:27.145816+00:00",
+  "previous_last_timestamp": "2026-11-28 23:00:00",
+  "new_last_timestamp": "2026-12-01 23:00:00",
+  "new_records_added_hours": 72,
+  "total_records_hourly": 148296,
+  "total_records_daily": 6179,
+  "total_records_monthly": 204
 }
