@@ -1,16 +1,16 @@
 {
   "source": "IPMet/UNESP Bauru – https://www.ipmetradar.com.br/2estacao.php",
-  "fetched_at_utc": "2026-12-21T15:37:02+00:00",
-  "temp": 32.3,
+  "fetched_at_utc": "2026-12-21T16:07:02+00:00",
+  "temp": 32.7,
   "temp_max": 33.3,
   "temp_min": 21.6,
   "precipitation_today": 0.0,
-  "humidity": 51.0,
+  "humidity": 52.0,
   "humidity_min": 51.0,
-  "wind_speed": 5.2,
+  "wind_speed": 4.3,
   "wind_gust_max": 16.9,
-  "pressure": 944.4,
-  "solar_radiation": 979.0,
-  "reading_time_raw": "21/12 - 12:35",
-  "reading_time": "2026-12-21T12:35:00-03:00"
+  "pressure": 943.9,
+  "solar_radiation": 812.0,
+  "reading_time_raw": "21/12 - 13:05",
+  "reading_time": "2026-12-21T13:05:00-03:00"
 }
